@@ -23,6 +23,8 @@ sessions.
 
 ---
 
+Onion is part of the Imago family of projects. Applications of the Imago systems on FPGA hardware are kept in [alh-Imago/Imago-FPGA-Explorations](https://github.com/alh-Imago/Imago-FPGA-Explorations).
+
 ## Try it in 60 seconds
 
 ```bash
